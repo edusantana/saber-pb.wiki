@@ -1,0 +1,2 @@
+- Utilizar estratégia diferente de Planilhas
+- Botões e painel no topo da página para facilitar navegação
