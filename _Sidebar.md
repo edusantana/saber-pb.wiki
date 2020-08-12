@@ -4,6 +4,6 @@
 
 # Instalação
 
-[[Instalação no PC]]
+[[Instalação no Computador]]
 
 [[Instalação no Celular]]
