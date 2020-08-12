@@ -8,6 +8,10 @@
 
 [[Instalação no Celular]]
 
+# [[Instruções Gerais]]
+
+
+
 # Registro de Aula
 
 [[Introdução ao Registro de Aula]]
