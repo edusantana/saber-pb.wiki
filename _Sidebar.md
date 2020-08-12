@@ -7,3 +7,7 @@
 [[Instalação no Computador]]
 
 [[Instalação no Celular]]
+
+# Registro de Aula
+
+[[Visão geral do Registro de Aula]]
