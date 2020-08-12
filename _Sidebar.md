@@ -17,3 +17,7 @@
 # Registro de Aula
 
 [[Introdução ao Registro de Aula]]
+
+# Registro de frequência
+
+[Vídeo visão geral](https://www.youtube.com/watch?v=oVnPfS3olUQ)
