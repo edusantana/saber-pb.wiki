@@ -11,6 +11,8 @@
 
 **Ações contextualizadas**: são acessíveis somente em determinadas páginas. Ex: *Copiar registros* só aparece na tela de *Cadastro de Registro de Aula*.
 
+**Ações automáticas**: são executadas automaticamente. Ex: mover o foco para determinado componente.
+
 # Caixa atualizadora
 
 ![caixa-atualizadora](https://user-images.githubusercontent.com/3603111/90034002-79822980-dc96-11ea-8366-cdb4a77e3211.png)
