@@ -1,4 +1,4 @@
-## Testando registro de aula com Caixa Atualizadora
+## [[Registro de aula com Caixa Atualizadora]]
 
 Os `dados` para `Registro de aula` são:
 
