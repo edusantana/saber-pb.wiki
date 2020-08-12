@@ -24,6 +24,4 @@ Planejamento:
 ![tab](https://user-images.githubusercontent.com/3603111/90072840-7efb6600-dcce-11ea-8132-ead73b164de7.png)
 
 
-
-Utilizando o `Planejamento` acima, tente seguir as instruções do vídeo abaixo:
-
+Verifique que os campos da tela foram registrados.
