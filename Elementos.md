@@ -7,9 +7,9 @@
 
 ![acoes](https://user-images.githubusercontent.com/3603111/90031732-f364e380-dc93-11ea-8007-dd523243e235.png)
 
-**Ações gerais**: que estão acessíveis em várias páginas. Ex: Salvar, Limpar, Ajuda, etc.
+**Ações gerais**: são acessíveis através de várias páginas. Ex: Salvar, Limpar, Ajuda, etc.
 
-**Ações contextualizadas**: são ações que aparecem de acordo com a página que está sendo acessada. Ex: *Copiar registros* só aparece na tela de *Cadastro de Registro de Aula*.
+**Ações contextualizadas**: são acessíveis somente em determinadas páginas. Ex: *Copiar registros* só aparece na tela de *Cadastro de Registro de Aula*.
 
 # Caixa atualizadora
 
