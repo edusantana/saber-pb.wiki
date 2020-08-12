@@ -1,4 +1,4 @@
-## Testando registro de classe com Caixa Atualizadora
+## Testando registro de aula com Caixa Atualizadora
 
 ![caixa-atualizadora](https://user-images.githubusercontent.com/3603111/90034002-79822980-dc96-11ea-8366-cdb4a77e3211.png)
 
