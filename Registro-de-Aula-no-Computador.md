@@ -3,7 +3,7 @@
 Os `dados` para `Registro de aula` são:
 
 ```
-Data|Número de aulas|Conteúdos lecionados|Metodologia
+Data|Número de aulas|Conteúdos|Metodologia
 ```
 
 Se os `dados` forem preenchidos na `Caixa Atualizadora` e depois pressionar `TAB` os campos da tela são preenchidos.
