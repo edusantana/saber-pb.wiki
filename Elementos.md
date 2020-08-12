@@ -22,5 +22,7 @@ A **caixa atualizadora** tem duas funções:
 
 # Página de Opções
 
+![pagina-opcoes](https://user-images.githubusercontent.com/3603111/90041879-4cd30f80-dca0-11ea-8a2b-644a84bc8951.png)
+
 
 # Teclas de Atalho
