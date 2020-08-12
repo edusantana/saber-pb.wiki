@@ -1,5 +1,12 @@
 ## Testando registro de aula com Caixa Atualizadora
 
+```
+Data|Número de aulas|Conteúdos lecionados|Metodologias de Ensino Aplicadas
+```
+
+----
+
+
 ![caixa-atualizadora](https://user-images.githubusercontent.com/3603111/90034002-79822980-dc96-11ea-8366-cdb4a77e3211.png)
 
 Planejamento:
@@ -16,6 +23,3 @@ Planejamento:
 
 Utilizando o `Planejamento` acima, tente seguir as instruções do vídeo abaixo:
 
-```
-Data|Número de aulas|Conteúdos lecionados|Metodologias de Ensino Aplicadas
-```
