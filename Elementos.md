@@ -3,7 +3,7 @@
 ![painel-principal-ilustrado](https://user-images.githubusercontent.com/3603111/90035567-52c4f280-dc98-11ea-9c2c-dc35cfe730f7.png)
 
 
-## Botões de ação
+## Ações
 
 ![acoes](https://user-images.githubusercontent.com/3603111/90031732-f364e380-dc93-11ea-8007-dd523243e235.png)
 
