@@ -17,7 +17,9 @@
 
 # Registro de Aula
 
-[[Registro de Aula no Computador]]
+## [[Registro de Aula no Computador]]
+
+[[Registro de aula com Caixa Atualizadora]]
 
 # Registro de frequência
 
