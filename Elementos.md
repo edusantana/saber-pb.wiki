@@ -22,6 +22,8 @@ A **caixa atualizadora** tem duas funções:
 1. Preencher os campos da tela com base nas informações fornecidas
 2. Consumir um registro da **Caixa de registros**
 
+**NOTA**: Sua utilização foi automatizada, atualmente não precisamos interagir manualmente com ela.
+
 
 # Página de Opções
 
