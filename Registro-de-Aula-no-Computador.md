@@ -1,8 +1,12 @@
 ## Testando registro de aula com Caixa Atualizadora
 
+Os `dados` para `Registro de aula` são:
+
 ```
 Data|Número de aulas|Conteúdos lecionados|Metodologias de Ensino Aplicadas
 ```
+
+Se os `dados` forem preenchidos na `Caixa Atualizadora` e depois pressionar `TAB` os campos da tela são preenchidos.
 
 ----
 
