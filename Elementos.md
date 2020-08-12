@@ -27,3 +27,6 @@ A **caixa atualizadora** tem duas funções:
 
 
 # Teclas de Atalho
+
+
+![teclas-de-atalho](https://user-images.githubusercontent.com/3603111/90045066-eac8d900-dca4-11ea-8c49-7459e23fa366.png)
