@@ -8,7 +8,9 @@
 
 [[Instalação no Celular]]
 
-# [[Instruções Gerais]]
+# Introdução
+
+[[Organização]]
 
 
 
