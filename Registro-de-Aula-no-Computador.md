@@ -8,7 +8,7 @@ Planejamento:
 28/11/2017|2|Capoeira e judô.|Prática: capacidades físicas envolvidas nas modalidades.
 ```
 
-**Instruções**: Abra uma disciplina e uma turma, clicar em "Novo Registro de Aula", colar o planejamento acima na `Caixa Atualizadora` e depois pressionar TAB.
+**Instruções**: Abra uma disciplina e uma turma, clique em "Novo Registro de Aula", cole o planejamento acima na `Caixa Atualizadora` e depois pressione TAB.
 
 ![tab](https://user-images.githubusercontent.com/3603111/90072840-7efb6600-dcce-11ea-8132-ead73b164de7.png)
 
