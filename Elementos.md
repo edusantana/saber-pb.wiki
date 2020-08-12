@@ -1,3 +1,5 @@
+Nesta página são apresentado os principais elementos da extensão.
+
 # Painel principal
 
 ![painel-principal-ilustrado](https://user-images.githubusercontent.com/3603111/90035567-52c4f280-dc98-11ea-9c2c-dc35cfe730f7.png)
